@@ -1,0 +1,1158 @@
+[
+    {
+        "name": "абрикосовое варенье",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "абрикосовое пюре",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "абрикосы",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "авокадо",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "агар-агар",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "айва",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "ананас",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "ананасы консервированные",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "анис",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "апельсин",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "апельсиновая цедра",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "апельсиновый сок",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "арахис",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "арахисовое масло",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "базилик",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "баклажаны",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "бальзамический уксус",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "банан",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "бекон",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "белое вино",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "белый хлеб",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "бергамот",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "бисквит",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "бобы",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "болгарский перец",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "бразильский орех",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "брокколи",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "брусника",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "брынза",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "булгур",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "ваниль",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "ванильный сахар",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "варенье",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "вафли",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "вермишель",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "ветчина",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "вино",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "виноград",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "виски",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "вишня",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "вода",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "водка",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "говядина",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "горох",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "горчица",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "гранат",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "гречка",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "грибы",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "грибы белые",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "грибы вешенки",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "грибы лисички",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "грибы маслята",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "грибы опята",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "грибы сушеные",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "грибы шампиньоны",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "груша",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "джем",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "дрожжи",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "желатин",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "желток яичный",
+        "measurement_unit": "шт"
+    },
+    {
+        "name": "зелень",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "зеленый горошек",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "зеленый лук",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "зеленый чай",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "земляника",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "зефир",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "зира",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "изюм",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "имбирь",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "индейка",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "инжир",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "йогурт",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "кабачок",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "какао",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "кальмары",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "каперсы",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "капуста",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "капуста белокочанная",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "капуста брокколи",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "капуста брюссельская",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "капуста краснокочанная",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "капуста пекинская",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "капуста цветная",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "карамель",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "кардамон",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "карп",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "картофель",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "картофельное пюре",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "картофельный крахмал",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "карри",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "кедровые орехи",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "кефир",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "киви",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "кинза",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "клубника",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "клюква",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "кокос",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "кокосовая стружка",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "кокосовое молоко",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "коньяк",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "корица",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "кофе",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "кофе растворимый",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "крабовые палочки",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "красная икра",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "красная рыба",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "красное вино",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "красный лук",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "крахмал",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "креветки",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "кукуруза",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "кукурузная крупа",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "кукурузная мука",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "кукурузные хлопья",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "кумин",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "курага",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "куриная грудка",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "куриное филе",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "курица",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "куркума",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "лаваш",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "лавровый лист",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "лайм",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "лапша",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "лапша рисовая",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "лимон",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "лимонная кислота",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "лимонный сок",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "лосось",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "лук",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "лук зеленый",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "лук красный",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "лук порей",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "лук репчатый",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "майонез",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "мак",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "макароны",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "малина",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "манго",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "манная крупа",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "маргарин",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "маршмеллоу",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "маскарпоне",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "масло",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "масло оливковое",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "масло растительное",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "масло сливочное",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "мед",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "миндаль",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "молоко",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "молоко сгущенное",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "морковь",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "мороженое",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "мука",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "мука гречневая",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "мука кукурузная",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "мука пшеничная",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "мука ржаная",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "мускатный орех",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "мята",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "огурец",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "окорок",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "оливки",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "оливковое масло",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "орегано",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "орехи",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "орехи грецкие",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "орехи кешью",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "палтус",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "паприка",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "пармезан",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "патиссоны",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "паштет",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "перепелиные яйца",
+        "measurement_unit": "шт"
+    },
+    {
+        "name": "перец",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "перец белый",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "перец болгарский",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "перец душистый",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "перец красный",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "перец красный молотый",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "перец острый",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "перец черный",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "перец черный горошком",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "перец черный молотый",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "перец чили",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "персик",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "петрушка",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "печенье",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "пиво",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "помидор",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "помидоры",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "помидоры в собственном соку",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "помидоры черри",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "простокваша",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "пудра сахарная",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "пшеничная мука",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "пшено",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "разрыхлитель",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "рис",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "рикотта",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "розмарин",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "ром",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "руккола",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "рыба",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "рябчик",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "ряженка",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "салат",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "салат айсберг",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "сало",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "сахар",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "сахарная пудра",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "свекла",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "свинина",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "сгущенное молоко",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "сельдерей",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "сельдь",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "семга",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "семечки",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "сироп",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "сливки",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "сливочное масло",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "сливочный сыр",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "слива",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "сметана",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "сода",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "соевый соус",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "сок",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "соленые огурцы",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "соль",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "сосиски",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "соус",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "соус соевый",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "соус томатный",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "спаржа",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "специи",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "сухари панировочные",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "сухофрукты",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "сыр",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "сыр пармезан",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "сыр плавленый",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "сыр твердый",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "сыр фета",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "творог",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "тесто",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "тесто дрожжевое",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "тесто песочное",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "тесто слоеное",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "тимьян",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "томатная паста",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "томатный сок",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "томатный соус",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "тунец",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "тыква",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "укроп",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "уксус",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "уксус винный",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "устрицы",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "утка",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "фарш",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "фасоль",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "фета",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "фисташки",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "форель",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "фундук",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "хлеб",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "хлебцы",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "хрен",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "цветная капуста",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "цедра",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "цукаты",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "чай",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "черника",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "чернослив",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "чеснок",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "чечевица",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "шампанское",
+        "measurement_unit": "мл"
+    },
+    {
+        "name": "шампиньоны",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "шоколад",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "шоколад белый",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "шоколад горький",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "шоколад молочный",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "шоколад темный",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "шпинат",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "щавель",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "щука",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "яблоки",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "яблоко",
+        "measurement_unit": "г"
+    },
+    {
+        "name": "яйца",
+        "measurement_unit": "шт"
+    },
+    {
+        "name": "яйцо",
+        "measurement_unit": "шт"
+    }
+]
